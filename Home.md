@@ -11,7 +11,9 @@ Access to these devices is provided using a simple-to-use and consistent web int
 
 `http://192.168.1.1/v2/blink1/0?mode=glimmer&rgb=ff00ff`
 
-Will tell the first Blink(1) connected to the Pi on 192.168.1.1 to glimmer magenta, while:
+Will tell the first Blink(1) connected to the Pi on 192.168.1.1 to glimmer magenta.
+
+This:
 
 `http://192.168.1.1/v2/unicornhathd/0?mode=text&text=Hello, world!&icon=thing-world`
 
