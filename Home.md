@@ -9,11 +9,11 @@ Here you find excellent Python application that controls your Raspberry Pi I-o-T
 
 Access to these devices is provided using a simple-to-use and consistent web interface.  For example:
 
-`http://192.168.1.1/blink1/0?mode=glimmer&rgb=ff00ff`
+`http://192.168.1.1/v2/blink1/0?mode=glimmer&rgb=ff00ff`
 
 Will tell the first Blink(1) connected to the Pi on 192.168.1.1 to glimmer magenta, while:
 
-`http://192.168.1.1/unicornhathd/0?mode=text&text=Hello, world!&icon=thing-world`
+`http://192.168.1.1/v2/unicornhathd/0?mode=text&text=Hello, world!&icon=thing-world`
 
 Will scroll the text "Hello, world!" on a Unicorn HAT HD using a globe icon.
 
