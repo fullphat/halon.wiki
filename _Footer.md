@@ -1,2 +1,2 @@
-**RedSquare**  
-&copy; 2017 full phat products
+**Halon**  
+&copy; 2018 full phat products
