@@ -1,6 +1,5 @@
-Welcome Comrade!
 
-Here you find excellent Python application that controls your Raspberry Pi I-o-T devices.  We have current big support and we have plans for bigger support too.  At the moment, we support:
+At the moment, we support:
 
 * Pimoroni [Unicorn HAT](https://shop.pimoroni.com/products/unicorn-hat) and [Unicorn HAT HD](https://shop.pimoroni.com/products/unicorn-hat-hd)
 * [MAX7219 8x8 Pixel LED](http://raspi.tv/2013/8-x-8-led-array-driven-by-max7219-on-the-raspberry-pi-via-python)
