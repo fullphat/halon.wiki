@@ -1,4 +1,14 @@
 
+## Synopsis
+
+Halon brings together the wonderful world of mini gadgets designed for Raspberry Pi and other similar devices.  The aim is to provide a consistent interface that allows users to quickly and easily generate alerts and notifications without needing to know how the specific gadget works, or even which gadget is connected.
+
+## How it works
+
+When launched, Halon will discover the different types of gadget connected to the device.  It will then start a webserver running on a specific port (which can be changed).  After that, it's just a case of sending a `GET` request with the alert details.
+
+## Supported gadgets
+
 At the moment, we support:
 
 * Pimoroni [Unicorn HAT](https://shop.pimoroni.com/products/unicorn-hat) and [Unicorn HAT HD](https://shop.pimoroni.com/products/unicorn-hat-hd)
@@ -6,15 +16,23 @@ At the moment, we support:
 * [Blink(1) USB LED](https://blink1.thingm.com)
 * PCD8544 LCD display (used in the original Nokia 3310 phones)
 
-Access to these devices is provided using a simple-to-use and consistent web interface.  For example:
+## Request syntax
 
-`http://192.168.1.1/v2/blink1/0?mode=glimmer&rgb=ff00ff`
+`http://server:port/v2/{gadget}/{unit}?{command}`
 
-Will tell the first Blink(1) connected to the Pi on 192.168.1.1 to glimmer magenta.
+`{gadget}` is the name of the gadget; if you have more than one of the same gadget type, you can talk to each gadget using a different `{unit}` number.  {command} is the command to send to the specific gadget.
+
+## Example requests
+
+Assuming Halon is running on port 6789 on a device called `cs30`, the following:
+
+`http://cs30:6789/v2/blink1/0?mode=glimmer&rgb=ff00ff`
+
+Will tell the first Blink(1) to glimmer magenta.
 
 This:
 
-`http://192.168.1.1/v2/unicornhathd/0?mode=text&text=Hello, world!&icon=thing-world`
+`http://cs30:6789/v2/unicornhathd/0?mode=text&text=Hello, world!&icon=thing-world`
 
 Will scroll the text "Hello, world!" on a Unicorn HAT HD using a globe icon.
 
