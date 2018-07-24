@@ -38,3 +38,6 @@ Will scroll the text "Hello, world!" on a Unicorn HAT HD using a globe icon.
 
 For more information, check out the API Reference and, if you fancy writing a device driver, check out the Device Interface Reference.
 
+### V3 syntax
+
+`http://server:port/v3/{gadget}/{unit}/{command}[?{additional arguments}]`
