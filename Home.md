@@ -20,7 +20,7 @@ At the moment, we support:
 
 `http://server:port/v2/{gadget}/{unit}?{command}`
 
-`{gadget}` is the name of the gadget; if you have more than one of the same gadget type, you can talk to each gadget using a different `{unit}` number.  {command} is the command to send to the specific gadget.
+`{gadget}` is the name of the gadget; if you have more than one of the same gadget type, you can talk to each gadget using a different `{unit}` number.  `{command}` is the command to send to the specific gadget.
 
 ## Example requests
 
